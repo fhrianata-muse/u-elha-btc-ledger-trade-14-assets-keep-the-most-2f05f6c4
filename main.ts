@@ -37,7 +37,6 @@
 // TypeScript (node 22 runs it as it is). Lines are split on "\n" alone.
 
 const STEP_MS = 15 * 60_000;
-const HOLD = '{"action":"hold"}\n';
 
 interface Pending {
   side: 'buy' | 'sell';
